@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Cute pink background */
+  background: linear-gradient(
+    135deg,
+    #ffb6d9,
+    #ffd6eb,
+    #ffc2e2
+  );
+}
+
+/* Header */
+header {
+  text-align: center;
+  background-color: #ff69b4;
+  color: white;
+  padding: 20px;
+}
+
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Welcome box */
+.hero-box {
+  background: white;
+  width: 70%;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* Dino cards */
+.dino-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.dino-card {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  width: 220px;
+  text-align: center;
+}
+
+.dino-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+h3 {
+  color: #ff69b4;
+}
