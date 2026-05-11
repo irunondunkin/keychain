@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Dino Keychains</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🦖 Cute Dino Keychains 🦕</h1>
+  <h2>By Abby & Liana</h2>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="page2.html">Page 2</a>
+    <a href="page3.html">Page 3</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero-box">
+    <h2>Welcome!</h2>
+    <p>
+      Welcome to our cute dinosaur keychain website!
+      We love fun colorful dinos and adorable accessories.
+    </p>
+  </div>
+
+  <div class="dino-container">
+
+    <div class="dino-card">
+      <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa" alt="Pink Dino">
+      <h3>Pink T-Rex Keychain</h3>
+    </div>
+
+    <div class="dino-card">
+      <img src="https://images.unsplash.com/photo-1589656966895-2f33e7653819" alt="Cute Dino">
+      <h3>Pastel Dino Keychain</h3>
+    </div>
+
+    <div class="dino-card">
+      <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7" alt="Dinosaur">
+      <h3>Mini Dino Plush Keychain</h3>
+    </div>
+
+  </div>
+
+</main>
+
+</body>
+</html>
